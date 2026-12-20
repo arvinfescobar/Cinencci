@@ -21,9 +21,7 @@ Latest Release
 
 <escape>**</escape>Version 1.14.0
 
-Download the latest version of Cinencci from the official GitHub Releases page.
-
-"Download Cinencci" (https://github.com/arvinfescobar/Cinencci/releases)
+Download the latest version of Cinencci from the official GitHub Releases page below.
 
 Installation
 
@@ -42,9 +40,9 @@ System Requirements
 
 About
 
-Cinencci is a personal project conceptualized, designed, and directed by Arvin Escobar.
+Cinencci is an independently developed Android music player, conceptualized, designed, engineered, and directed by Arvin Escobar.
 
-The application was brought to life through AI-assisted development, guided by my own product ideas, technical direction, interface decisions, and audio engineering vision.
+Cinencci is a personal software project that I have chosen to make available to the public, free of charge, for personal and non-commercial use under the PolyForm Noncommercial License 1.0.0.
 
 Cinencci is distributed free of charge so listeners can enjoy its features and experience the project.
 
