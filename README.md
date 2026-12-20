@@ -7,9 +7,9 @@ Combining native Android audio capabilities with a dedicated C++17 DSP engine, C
 Screenshots
 
 <p align="center">
-  <img src="screenshots/now-playing.jpg" width="30%" alt="Cinencci Now Playing">
-  <img src="screenshots/library.jpg" width="30%" alt="Cinencci Library">
-  <img src="screenshots/engine.jpg" width="30%" alt="Cinencci Engine">
+  <img src="screenshots/now-playing.png" width="50%" alt="Cinencci Now Playing">
+  <img src="screenshots/library.png" width="50%" alt="Cinencci Library">
+  <img src="screenshots/engine.png" width="50%" alt="Cinencci Engine">
 </p>Key Capabilities
 
 - Audio Transport & Output Inspection: Native AAudio (MMAP Exclusive & Shared), AudioTrack Direct/Offload, Android 14+ "AudioMixerAttributes" USB Bit-Perfect negotiation, USB Bit-Perfect via libusb, and negotiated Bluetooth A2DP codec telemetry.
