@@ -19,7 +19,7 @@ Screenshots
 
 Latest Release
 
-<escape>**</escape>Version 1.14.0
+<escape></escape>Version 1.14.0
 
 Download the latest version of Cinencci from the official GitHub Releases page below.
 
