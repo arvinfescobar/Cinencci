@@ -71,4 +71,4 @@ You may not:
 - Monetize the software through subscriptions, advertisements, or in-app purchases.
 - Commercially exploit derivative works.
 
-See the ""LICENSE"" (./LICENSE) file in the root of this repository for the complete legal terms.
+See the "LICENSE" (./LICENSE) file in the root of this repository for the complete legal terms.
